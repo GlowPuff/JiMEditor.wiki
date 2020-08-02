@@ -1,1 +1,0 @@
-Documentation for the editor can be found here...eventually.

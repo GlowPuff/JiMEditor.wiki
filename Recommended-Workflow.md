@@ -1,4 +1,3 @@
-# Recommended Workflow
 Once the concepts of Chapters, Triggers and Events are understood, designing Scenarios will be easier because these components are what really drive a Scenario forward. So if you haven't read the component overview on the Home page, [you should do that first](https://github.com/GlowPuff/JiMEditor/wiki). There is no "right" way of creating a Scenario, but below is a general outline that may make your first one easier to design.
 
 ### Creating Your Journey

@@ -1,5 +1,5 @@
 # Recommended Workflow
-Once the concepts of Chapters, Triggers and Events are understood, designing Scenarios will be easier because these components are what really drive a Scenario forward. So if you haven't read the component overview on the Home page, [you should do that first](). There is no "right" way of creating a Scenario, but below is a general outline that may make your first one easier to design.
+Once the concepts of Chapters, Triggers and Events are understood, designing Scenarios will be easier because these components are what really drive a Scenario forward. So if you haven't read the component overview on the Home page, [you should do that first](https://github.com/GlowPuff/JiMEditor/wiki). There is no "right" way of creating a Scenario, but below is a general outline that may make your first one easier to design.
 
 ### Creating Your Journey
 I would recommend a very simple mission as your first Scenario. In my [video demo of the editor](https://www.youtube.com/watch?v=J5u6YwjxIgU), I have the heroes escorting a farmer's prized pig to market. With a mission in mind, give the Scenario a name. Click the text at the top of the app windows where it says "Click Text to Edit Scenario Title". Type a name and hit the Enter key. 

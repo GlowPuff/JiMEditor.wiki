@@ -51,4 +51,4 @@ To permanently remove a component from the Scenario, select its name in the drop
 **Be careful when removing components. If you have other components referencing a component you remove, your Scenario naturally won't work as you expect.**
 
 ## Your First Journey
-Now you're ready to start tinkering with your own Scenario. Check out the [Recommended Workflow](https://github.com/GlowPuff/JiMEditor/wiki/Recommended-Workflow).
+Now you're ready to start tinkering with your own Scenario. Check out the [Tutorial](https://github.com/GlowPuff/JiMEditor/wiki/Tutorial) to learn the workflow of creating your own Journey.

@@ -14,7 +14,7 @@ Objectives are optional story elements that give the players a task to complete.
 
 An Objective can be triggered to start, and fire a Trigger when it's completed by the players.
 
-### Interactions
+### Interactions (also called **Events**)
 Except for the Text Dialog, Interactions provide challenges for players to overcome. There are 5 types of Interactions: Text Dialog, Story Branch, Monster Threat, Stat Test, and Decision Interaction. 
 
 The **Text Dialog** is a popup window that displays text to the players.
@@ -29,3 +29,8 @@ The **Story Branch** tests whether a specified Trigger has been set, then fires 
 
 ### Triggers
 Triggers have 2 purposes. First, they activate Interactive Events. Second, they hold a value of either true or false. Triggers start off with a value of false, and change to true when they are "triggered". **Story Branches** can check the value of a Trigger (either true or false) and fire off additional Triggers or Events depending on the result.
+
+## Recommended Workflow
+Once the concepts of Chapters, Triggers and Events are understood, designing Scenarios will be easier, because these components are what really drive a Scenario forward. There is no "right" way of creating a Scenario, but below is a general outline that may make your first one easier to design.
+
+TODO

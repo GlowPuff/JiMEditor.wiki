@@ -69,7 +69,7 @@ Click the green check when you're done with the Scenario Settings.
 
 **NOTE: The companion app does NOT support multiple pages of text at this time. Only edit PAGE 1 of any text editor.**
 
-### Changing the Objective
+### Modifying the Objective
 Come up with an initial task for the heroes to complete. This will be their first Objective, previously specified in the Scenario Settings. Select "Default Objective" in the left panel and click the properties button to edit it.
 
 Since this Objective has already been set to activate from the Scenario Settings as the First Objective, you can leave the top dropdown set to None. **All** further Objectives you create will have to be triggered by a Trigger, specified in the dropdown menu. Without a Trigger set here, there is no way to activate an Objective.

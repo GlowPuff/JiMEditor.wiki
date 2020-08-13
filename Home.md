@@ -10,3 +10,22 @@ A Chapter is just a group of tiles that gets placed on the board when the Chapte
 Tiles created for a Chapter can be either Fixed or Random, specified in the Chapter Editor (click Properties in the Chapter box on the main screen). **Fixed tiles** will be laid out on the board exactly as you design them in the Tile Editor. The only "randomness" will be **how they connect** to adjacent Chapter tiles. **Random tiles** are chosen by you (up to 4) in the Tile Pool Editor and placed randomly by the companion app when the Chapter they're in is triggered. Each time the Scenario is played, the layout of Chapters with random tiles will be different (position and rotation).
 
 ### Objectives
+Objectives are optional story elements that give the players a task to complete. One Objective can be active at a time. When you start a new project, a default Objective is created for you (named Default Objective), but this may change in the future since it's an optional component to have in a Scenario.
+
+An Objective can be triggered to start, and fire a Trigger when it's completed by the players.
+
+### Interactions
+Except for the Text Dialog, Interactions provide challenges for players to overcome. There are 5 types of Interactions: Text Dialog, Story Branch, Monster Threat, Stat Test, and Decision Interaction. 
+
+The **Text Dialog** is a popup window that displays text to the players.
+
+The **Story Branch** tests whether a specified Trigger has been set, then fires additional Triggers or Events based on the result.
+
+**Monster Threats** describe one or more groups of monsters that are spawned on the board.
+
+**Stat Tests** present an Attribute test to the players. Players must draw a specified number of successes on their card draw in order to pass a test. 
+
+**Decision Interactions** present 2 (optionally 3) choices to the players. These choices are presented in the companion app with buttons labeled with text you specify. Depending on which choice the players choose, Triggers are fired so you can keep track of which choice was made.
+
+### Triggers
+Triggers 

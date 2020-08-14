@@ -1,4 +1,4 @@
-Below is a general workflow you can follow when creating your Scenarios. To help keep track of components, you should give **descriptive names** to everything you add. It's also recommended that you work through **one Chapter at a time**, setting up all Events and Triggers that Chapter will be using, and wiring them together.
+Below is a general workflow you can follow when creating your Scenarios. To help keep track of components, you should give **descriptive names** to everything you add. It's also recommended that you work through **one Chapter at a time**, setting up all Events and Triggers that Chapter will be using, and wiring them together as needed.
 
 ### Edit Scenario Settings
 * Change the **Title**
@@ -37,6 +37,7 @@ Below is a general workflow you can follow when creating your Scenarios. To help
 
 ### Rinse and Repeat
 * Add more Chapters and go through the process again until your story is told
+* **Don't forget to set up a Trigger to activate the next Chapter**
 
 ### Save Your Journey
 * Don't forget to save your project!

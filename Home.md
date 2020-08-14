@@ -5,6 +5,8 @@ A Scenario is made up of a few core components - Chapters, Objectives, Interacti
 
 A video demonstration of the editor can be [viewed on YouTube](https://www.youtube.com/watch?v=J5u6YwjxIgU).
 
+A [recommended Workflow](https://github.com/GlowPuff/JiMEditor/wiki/Workflow) is also available for reference while creating your Scenarios.
+
 # Editor Basics
 Learning the basics of what makes up a Scenario will make building your creations easier. Learn about the root Scenario Settings, an overview of the core components, and basic editing tasks.
 

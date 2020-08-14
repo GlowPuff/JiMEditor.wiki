@@ -36,8 +36,11 @@ Below is a general workflow you can follow when creating your Scenarios. To help
 * The Token will change color depending on the Token Type you gave it
 
 ### Rinse and Repeat
-* Add more Chapters and go through the process again until your story is told
-* **Don't forget to set up a Trigger to activate the next Chapter**
+* Add more Chapters and go through this process again until your story is told
+* Don't forget to **set up Triggers and assign them** to activate these Chapters (**Triggered By** setting)
+* Give new Chapters optional Flavor Text that is shown when any tile in the Chapter is initially explored
+
+### End The Scenario
 * Don't forget to set up a Trigger that **fires the Resolution Text** and **ends your Scenario**
 
 ### Save Your Journey

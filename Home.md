@@ -1,9 +1,12 @@
-## Getting Started
+# Getting Started
 Start the app and select "New Standalone Scenario" under the New Project section on the right. Campaigns are not supported yet.
 
-A Scenario is made up of a few core components - Chapters, Objectives, Interactions and Triggers. Each component has its own Wiki page with detailed information.
+A Scenario is made up of a few core components - Chapters, Objectives, Interactions and Triggers. Each component has its own Wiki page with detailed information (see the sidebar on the right). For now, start with **Editor Basics** below for an overview of what makes up a Scenario and learn about the app's editing features.
 
 A video demonstration of the editor can be [viewed on YouTube](https://www.youtube.com/watch?v=J5u6YwjxIgU).
+
+# Editor Basics
+Learning the basics of what makes up a Scenario will make building your creations easier. Learn about the root Scenario Settings, an overview of the core components, and basic editing tasks.
 
 ## Scenario Settings
 The Scenario Title can be changed at any time by clicking its text at the top of the app window and hitting Enter to confirm. The Scenario Settings can be viewed by clicking the gear button to the right of the Scenario Title. Here, you can specify a starting Objective to show the players, add any Threat thresholds your mission will have, and edit the Intro and ending Resolution text. This is also where you specify whether the Scenario is a Journey with map tiles, or a Battle on the large square gameboard mats. **Only Journeys are supported by the companion app at this time**.
@@ -33,16 +36,16 @@ The **Story Branch** tests whether a specified Trigger has been set, then fires 
 **Decision Interactions** present 2 (optionally 3) choices to the players. These choices are presented in the companion app with buttons labeled with text you specify. Depending on which choice the players choose, Triggers are fired so you can keep track of which choice was made.
 
 ### Triggers
-Triggers have 2 purposes. First, they activate Interactive Events. Second, and simultaneously, they hold a value of either true or false. Triggers start off with a value of false, and change to true when they are "triggered". **Story Branches** can check the value of a Trigger (either true or false) and fire off additional Triggers or Events depending on the result. **Triggers can only be triggered ONCE**.
+Triggers have 2 purposes. First, they instruct the companion app to activate Interactive Events. Second, and simultaneously, they hold a value of either true or false. Triggers start off with a value of false, and change to true when they are "triggered". **Story Branches** can check the value of a Trigger (either true or false) and fire off additional Triggers or Events depending on the result. **Triggers can only be fired ONCE**.
 
-When you start a new Scenario, the editor creates 2 useful Triggers to start you off - "Scenario Ended" and "Objective Complete". These are described below under **Recommended Workflow** and can be deleted if you won't be using them.
+When you start a new Scenario, the editor creates 2 useful Triggers to start you off - **"Scenario Ended"** and **"Objective Complete"**. These are described in the **Tutorial** and can be deleted if you won't be using them.
 
 ## Adding and Editing Components
 There are 2 ways to add new components to a Scenario. Along the top of the app window are 4 buttons, one for each component type you can create. Click the button for the component you want to add. This will open the properties window for that component. Click the green check to finalize your settings, or click the X to cancel.
 
 The other way to add new components can be found along the left side of the app window. There, you will find 3 sections - Objectives, Events, and Triggers. Click the green + button for the component you want to create. 
 
-Chapters can only be created by using the New Chapter button along the top of the app window. Chapters you create will stack up in a row in the middle of the app window. You can edit a chapter by clicking its Properties button.
+Chapters can only be created by using the New Chapter button along the top of the app window. Chapters you create will stack up in rows in the middle of the app window. You can edit a chapter by clicking its Properties button.
 
 To edit a component, select the component's name in the dropdown menu in the left panel and click the gray Properties button (gear icon) to open its editor window.
 

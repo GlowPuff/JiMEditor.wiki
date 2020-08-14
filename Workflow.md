@@ -27,10 +27,10 @@ Below is a general workflow you can follow when creating your Scenarios. To help
 
 ### Edit Tiles
 * Use the Tile Editor to add/remove/position tiles in the Chapter
-* Be sure to check **Is Starting Tile** for the tile you want the players to start on
+* If it's the Start Chapter, be sure to check **Is Starting Tile** for the tile you want the players to start on
 
 ### Assign Tokens
-* Access the Token Editor by double clicking a tile in the Tile Editor, or selecting a tile and clicking Edit Tokens
+* Access the Token Editor in the Tile Editor by either double clicking a tile or selecting a tile and clicking Edit Tokens
 * Add and position Tokens within the tile - they will be colored gray until assigned an Event
 * **Assign the Events you created and checked as Token Interactions to the Tokens**
 * The Token will change color depending on the Token Type you gave it
@@ -38,6 +38,7 @@ Below is a general workflow you can follow when creating your Scenarios. To help
 ### Rinse and Repeat
 * Add more Chapters and go through the process again until your story is told
 * **Don't forget to set up a Trigger to activate the next Chapter**
+* Don't forget to set up a Trigger that **fires the Resolution Text** and **ends your Scenario**
 
 ### Save Your Journey
 * Don't forget to save your project!

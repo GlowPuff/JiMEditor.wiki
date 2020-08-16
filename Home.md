@@ -38,7 +38,7 @@ The **Story Branch** tests whether a specified Trigger has been set, then fires 
 **Decision Interactions** present 2 (optionally 3) choices to the players. These choices are presented in the companion app with buttons labeled with text you specify. Depending on which choice the players choose, Triggers are fired so you can keep track of which choice was made.
 
 ### Triggers
-Triggers have 2 purposes. First, they instruct the companion app to activate Interactive Events. Second, and simultaneously, they hold a value of either true or false. Triggers start off with a value of false, and change to true when they are "triggered". **Story Branches** can check the value of a Trigger (either true or false) and fire off additional Triggers or Events depending on the result. **Triggers can only be fired ONCE**.
+Triggers have 2 purposes. First, they instruct the companion app to activate Events. Second, and simultaneously, they hold a value of either true or false. Triggers start off with a value of false, and change to true when they are "triggered". For example, **Story Branches** can check the value of a Trigger (either true or false) and fire off additional Triggers or Events depending on the result. **Triggers can only be fired ONCE**.
 
 When you start a new Scenario, the editor creates 2 useful Triggers to start you off - **"Scenario Ended"** and **"Objective Complete"**. These are described in the **Tutorial** and can be deleted if you won't be using them.
 

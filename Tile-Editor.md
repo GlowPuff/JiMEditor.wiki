@@ -1,6 +1,6 @@
 The Tile Editor is where you add and arrange tiles that will appear in the Chapter.
 
-To access the **Tile Editor**, click the **Tile Editor** button in the Chapter block in the main app window. You can also access the Tile Editor from within the Chapter properties window by clicking the Tile Editor button there.
+To access the **Tile Editor**, click the **Tile Editor** button in a Chapter block in the main app window. You can also access the Tile Editor from within the Chapter properties window by clicking the Tile Editor button there.
 
 Select a tile to add in the top dropdown menu, then click the green + button.
 

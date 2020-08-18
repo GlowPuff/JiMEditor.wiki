@@ -1,1 +1,1 @@
-TODO
+The **Text Event** is the simplest of all the Events. It simply pops up a dialog box to the players with text you provide.

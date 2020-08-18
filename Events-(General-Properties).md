@@ -2,7 +2,7 @@
 
 **Event Name** is a unique, descriptive name you give to the Event to help you refer to it elsewhere in the editor.
 
-When you CHECK **This Event is a Token Interaction**, you make this Event available to assign to a **Token**. Token Interactions are the same as normal Events except for HOW they are activated. Token Interactions are only activated when a player *interacts* with the **Token** it's been assigned to. They are given a **Token Type**: Person, Search, Threat or Darkness. The companion app will use the appropriate graphic when showing this Event's Token on the game tile. Only Token Interactions can be assigned to a Token in the **Token Editor**.
+When you CHECK **This Event is a Token Interaction**, you make this Event available to assign to a **Token**. Token Interactions are the same as normal Events except for HOW they are activated. Token Interactions are only activated when a player *interacts* with the **Token** it's been assigned to. They are given a **Token Type**: Person, Search, Threat or Darkness. The companion app will use the appropriate graphic when showing this Event's Token on the game tile. **Only Token Interactions can be assigned to a Token in the Token Editor**.
 
 If an Event is NOT CHECKED to be a **Token Interaction**, it can be Triggered to activate by setting **Triggered By**.
 

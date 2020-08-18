@@ -4,7 +4,7 @@ To access the **Tile Editor**, click the blue **Tile Editor** button in a Chapte
 
 Select a tile to add in the top dropdown menu, then click the green + button.
 
-Selected tiles are outlined in red. Information for selected tiles appears in the right-hand sidebar. To **remove** a tile, select it either by clicking it or selecting it in the **Tiles In Chapter** dropdown menu, then click the X button or press the Delete key on the keyboard.
+Selected tiles are outlined in red. Information for selected tiles appears in the right-hand sidebar. To **remove** a tile, select it either by clicking it in the editor or selecting it in the **Tiles In Chapter** dropdown menu, then click the X button or press the Delete key on the keyboard.
 
 Use the mouse to click and drag tiles around. Use the page up/down keys to rotate. Tiles will snap into place.
 

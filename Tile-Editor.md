@@ -10,6 +10,6 @@ Use the mouse to click and drag tiles around. Use the page up/down keys to rotat
 
 In the tile properties sidebar, **select A or B** to determine which side of the tile will be used.
 
-If the selected tile will be the player starting tile for the Scenario, CHECK **Is Starting Tile**.
+If the selected tile will be the player starting tile for the Scenario, CHECK **Is Starting Tile**. This is only relevant for tiles in the **Start Chapter**.
 
 To visit the **Token Editor** for the selected tile, double click it or select it and click **Edit Tokens**.

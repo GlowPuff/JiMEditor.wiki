@@ -24,7 +24,7 @@ Objectives are optional story elements that give the players a specific task to 
 
 An Objective can be triggered to start, and itself can fire a Trigger when it's completed by the players.
 
-### Interactions (also called **Events**)
+### Events
 Interactions provide a means to present players with challenges, choices and simple text. There are 5 types of Interactions: Text Dialog, Story Branch, Monster Threat, Stat Test, and Decision Interaction. 
 
 The **Text Dialog** is a popup window that displays text to the players.

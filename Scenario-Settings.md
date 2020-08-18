@@ -6,7 +6,7 @@ Players accumulate Threat at the end of their turn in the Shadow Phase of the ga
 
 If you won't be using Threat in your Scenario, either CHECK **Don't use Threat** or just don't add any Threshold Blocks.
 
-If your Scenario will start with an Objective as soon as it begins, select it under **First Objective** to automatically activate it after the Scenario begins.
+If your Scenario will start with an Objective as soon as it begins, select it under **First Objective** to automatically activate it after the Scenario starts.
 
 Inside **Flavor Text** there are 2 different blocks of text you can edit. The **Introduction Text** is shown to players at the start of the Scenario. The **Resolution Text** is shown when the Scenario ends. Multiple **Resolution Text** items can be added with the green + button, each with their own story text. In this manner, multiple different endings can be created for your Scenario. Each **Resolution Text** has to be Triggered (required) in order to activate it. Click the blue edit button to open the text editor. Set the Trigger that will activate this Resolution in the **Triggered By** dropdown menu.
 

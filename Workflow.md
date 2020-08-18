@@ -25,7 +25,7 @@ Below is a general workflow you can follow when creating your Scenarios. To help
 * Wire up any Triggers as needed
 * If an Event is going to have a Person/Search/Threat/Darkness Token assigned to it on the gameboard, be sure to **check it as a Token Interaction**
 
-### Edit Tiles
+### Add Tiles
 * Use the Tile Editor to add/remove/position tiles in the Chapter
 * If it's the Start Chapter, be sure to check **Is Starting Tile** for the tile you want the players to start on
 

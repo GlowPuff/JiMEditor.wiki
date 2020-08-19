@@ -6,5 +6,8 @@ The **Monster Name** edit field can be used in 2 different ways. First, **leavin
 
 Specify **How Many** monsters are in this group, from 1 to 3. All monsters in the group will have identical names and attributes. 
 
-If you wish to make one unique Orc Marauder, for example, you'd **edit his unique name**, then **select 1** from **How Many**. This will guarantee there is only 1 Marauder with this name and attributes. More Monster Groups can be added on the previous screen, and they will all spawn at once when Triggered.
+If you wish to make one uniquely named Orc Marauder boss, for example, you'd **edit his unique name**, then **select 1** from **How Many**. Give him some elite bonuses if you want. This will guarantee there is only 1 Marauder "boss" with this name and attributes. More Monster Groups can be added on the previous screen (his squad of goons), and they will all spawn at once when Triggered.
 
+Setup the Group's **Health**, **Damage**, and **Fear**. Set **Attack Negated By** to determine which Hero Attribute negates the Group's attack.
+
+At the bottom, set any **Elite Bonuses** and **Shield/Sorcery/Movement** attributes.

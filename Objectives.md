@@ -6,8 +6,8 @@ The **Objective Name** is a unique name you give the Objective in order to refer
 
 The **Objective Reminder** is the text that is shown at all times in the upper left of the companion app to remind the players of their current task.
 
-The **Objective Summary** is text that is shown to the players when the Objective is activated. Use it to describe what the players must do to complete the Objective. If **Skip Summary** is CHECKED, this summary is not shown when the Objective is activated. This is useful for multi-part Objectives that activate the next part without needing text feedback for the players. 
-
-For example, an Objective might have a **Summary** that tells the players to collect 2 turnips, and the **Reminder** might say "Collected 0 of 2 turnips". When the players collect one of the turnips, the Objective would be Triggered to complete and in turn fire another Objective with its **Skip Summary** CHECKED, and just an **Objective Reminder** saying "Collected 1 of 2 turnips". Finding the second turnip could then Trigger this Objective to complete.
+The **Objective Summary** is text that is popped up and shown to the players when the Objective is activated. Use it to describe what the players must do to complete the Objective. If **Skip Summary** is CHECKED, this summary is not popped up and shown when the Objective is activated. This is useful for multi-part Objectives that activate the next part without needing a text popup for the players.
 
 Under **Objective Completion** there are 2 Triggers that can be used. The first one (**required**) is the Trigger the Objective listens to in order to know when it's been completed. The second Trigger (**optional**) is fired after the Objective is completed. Use it to activate an Event or another Objective.
+
+Also under **Objective Completion** are options for rewards players get for completing the Objective. Set the Lore, XP and Threat Reduction rewards here.

@@ -2,7 +2,7 @@ General Properties are common options available for all Events. Note that a few 
 
 **Event Name** is the unique name you give to the Event to refer to it within the Editor.
 
-**Lore/XP/Threat rewards** are optional rewards given to the players after the Event is **activated**, regardless of whether the Event itself produces some kind of positive or negative outcome.
+**Lore/XP/Threat rewards** are optional rewards given to the players after the Event is **activated**, regardless of whether the Event itself produces some kind of positive or negative outcome. The Threat reward **reduces** the current Threat by the amount you choose.
 
 **Token Interaction Groups** allow you to **group** Events together. They are an optional feature used in Tile Blocks when you want the Events in that Block to be randomly chosen from the group and have their associated Tokens randomly placed on the tiles in the Block. To put an Event into a group, simply append "GRP#" to the end of the Event Name, where # is any number. For example, "light fire GRP1", without the quotes, will put that Event into a group called **GRP1**. You can put as many Events into a group as you wish. In the Tile Block, you can specify how many Events from that group are actually used (randomly chosen). See the **Random Token Interaction Group** help topic for details.
 

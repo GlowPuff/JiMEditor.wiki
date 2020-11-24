@@ -14,15 +14,16 @@ If a Tile Block uses **Random Token Interaction Groups**, it will be able to ran
 3) At the end of the Event Name, use "GRP#" to place it into an Interaction Group (without the quotes), where # uniquely identifies that group.
 4) Use this same GRP# naming convention to add other Token Interactions you create into this group.
 
-For example, two Events named "light fire GRP2" and "orc squad GRP2" will put both of the Events into an Interaction Group with the name "GRP2". You can put as many Events into groups as you wish. Only Events marked as **Token Interaction** can be placed into a Token Interaction Group.
+For example, two Events named "light fire GRP2" and "orc squad GRP2" will put both of the Events into an Interaction Group with the name "GRP2". You can put as many Events into groups as you wish. Only Events marked as **Token Interaction** can be placed into a Token Interaction Group. The Events you place into a Group **don't have to be the same kind of Event**. They can be any combination of Event types - Text, Enemies, Stat Tests, Decisions, etc.
 
-Now that you have some Events placed into Groups, you can make a Tile Block use that Group to randomly place Tokens representing those Events on its tiles. Use the dropdown menu to select which Group the Companion App will use. **Only Groups whose Events are ALL marked as Token Interactions will appear in the dropdown.** The Editor will tell you how many Events it found in that Group. It will also tell you how many fixed Tokens you've already placed on the Block's tiles. You can only use as many fixed/random Tokens as there are spaces available on the Block's tiles.
+Now that you have some Events placed into Groups, you can make a Tile Block use that Group to randomly place Tokens representing those Events on its tiles. Use the dropdown menu to select which Group the Tile Block will use. **Only Groups whose Events are ALL marked as Token Interactions will appear in the dropdown.** The Editor will tell you how many Events it found in that Group. It will also tell you how many fixed Tokens you've already placed on the Block's tiles. You can only use as many fixed/random Tokens as there are spaces available on the Block's tiles.
 
 The Editor tells you how many total spaces are available to place Tokens in the Block. It will also tell you the maximum number of Events that can be used out of the Group you've selected above. Enter a number up to the maximum. By using **less** Events than you have in the Group, each playthrough of your Scenario will be different, since Events are randomly chosen out of Groups. 
 
 #### Things To Keep In Mind
 1) Because Events are randomly chosen out of Groups, keep in mind not to place Events that are detrimental to Scenario completion into Groups since no Event is guaranteed to be used (UNLESS, of course, you are using ALL Events in the Group).
-2) If you place an Event into a Token Interaction Group, you typically don't want to use it elsewhere, whether that be in another Group or assigned to a Fixed Token in the Token Editor. This isn't for a technical reason - it could be confusing to players to see the same Token/Event appear in many places. You could, of course, design an Event where this would be normal.
+2) If you place an Event into a Token Interaction Group, you typically don't want to use it elsewhere, whether that be in another Group or assigned to a fixed Token in the Token Editor. This isn't for a technical reason - it could be confusing to players to see the same Token/Event appear in many places. You could, of course, design an Event where this would be normal.
+3) Only Events marked as **Token Interactions** can be placed into a Group.
 
 **Flavor Text** is optional story text that is shown to the players when the Block is **first activated**. It is only shown once.
 

@@ -31,8 +31,8 @@ The **Enemy Name** field can be used in 2 different ways. First, **leaving it bl
 
 If you wish to make one uniquely named Orc Marauder boss, for example, you'd **edit his unique name**, then **select 1** from **Enemy Count**. Give him health and damage, then add some elite bonuses if you want. More Scripted Groups can be added on the previous screen (his squad of goons), and they will all spawn with the boss when the Event is activated. Or leave it up to the Pool System to automatically flesh out the encounter with his sidekicks. Or use both systems!
 
-Set the Group's **Health** and **Damage/Fear**. Set **Attack Negated By** to determine which Hero Attribute negates the Group's attack.
+Set the Scripted Group's **Health** and **Damage/Fear**. Set **Attack Negated By** to determine which Hero Attribute negates the Group's attack.
 
 Select any **Elite Bonuses** and **Shield/Sorcery/Movement** attributes.
 
-Use the **Custom Difficulty Setting** option to make sure this Group ONLY appears in the CHECKED difficulty modes (Easy/Normal/Hard). Groups default to appear in all modes.
+Use the **Custom Difficulty Setting** option to make sure this Scripted Group ONLY appears in the CHECKED difficulty modes (Easy/Normal/Hard). Scripted Groups default to appear in all modes.

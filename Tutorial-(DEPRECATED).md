@@ -1,3 +1,6 @@
+### This Tutorial refers to old versions of the Editor and Companion App, but a lot of the information is still useful
+#### Note that "Chapters" are now called "Tile Blocks"
+
 Once the concepts of Chapters, Triggers and Events are understood, designing Scenarios will be easier because these components are what really drive a Scenario forward. So if you haven't read the Basics on the Home page, [you should do that first](https://github.com/GlowPuff/JiMEditor/wiki). There is no "right" way of creating a Scenario, but a [general workflow is available on this page](https://github.com/GlowPuff/JiMEditor/wiki/Workflow). We'll be following those guidelines for our Tutorial.
 
 In this tutorial, you'll be setting up the Scenario Settings, modifying the Objective, designing the tile layout of the Chapter, creating an Event, and assigning that event to a Token that gets placed on a tile. You'll set it up so that completing the Event marks the Objective as complete. Completing the Objective will in turn end the Scenario. You'll learn how to wire all this up using just the 2 default Triggers, the default Objective, and the default Start Chapter that are generated for you whenever you create a new Scenario project.

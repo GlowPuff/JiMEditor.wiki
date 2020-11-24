@@ -5,9 +5,16 @@ Help the Companion App lay out your Tile Blocks by marking it as **Dynamic** und
 
 A Tile Block can have either **Fixed** or **Random** tiles. **Fixed** tiles are laid out in the Tile Editor and appear exactly as you design them every time the Scenario is played in the Companion App. With **Random** tiles, you assign a number of tiles in the Random Tile Editor, and the companion app will randomly fit them together. The layout will be different every time the Scenario is played. The **Start Block** cannot use randomly generated tiles - it can only use **Fixed** tiles. Edit tiles in the **Tile Editor**.
 
-If a Tile Block uses **Random Token Interaction Groups**, it will be able to randomly choose Events from a group you create, assign them to Tokens, and randomly place those Tokens on its tiles. This is opposed to fixed Tokens that you assign and place by hand in the Tile and Token Editors. Fixed and Random Token Interaction Groups can be used together in a Tile Block.
+### Token Interaction Groups
+If a Tile Block uses **Random Token Interaction Groups**, it will be able to randomly choose Events from a Group you create, assign them to Tokens, and randomly place those Tokens on its tiles. This is opposed to fixed Tokens that you explicitly assign and place by hand in the Tile and Token Editors. Fixed and Random Token Interaction Groups can be used together in a Tile Block. A fixed Token uses the same position and points to the same Event every time the Scenario is played. Random Token Interaction Groups use different Events in different places on the board on every playthrough. Replaying the Scenario seems different each time its played.
 
-You create a pool of Events for the Companion App to draw from by assigning Events to a **Token Interaction Group**. This is done with a special naming convention in the Event Editor. When naming an Event, you can place it into a Token Interaction Group by appending "GRP#" to the end of the name (without the quotes), where # is the group identifier. For example, an Event named "light fire GRP2" will put the Event into an Interaction Group with the name "GRP2". You can put as many Events into groups as you wish. Only Events marked as **Token Interaction** can be placed into a Token Interaction Group.
+#### Creating Token Interaction Groups
+1) When creating an Event to be placed into a Group, make sure **Token Interaction** is checked in its Properties.
+2) Select a Token Type (Search/Person/Threat/Darkness) for the Event.
+3) At the end of the Event Name, use "GRP#" to place it into an Interaction Group (without the quotes), where # uniquely identifies that group.
+4) Use this same GRP# naming convention to add other Token Interactions you create into this group.
+
+For example, an Event named "light fire GRP2" will put the Event into an Interaction Group with the name "GRP2". You can put as many Events into groups as you wish. Only Events marked as **Token Interaction** can be placed into a Token Interaction Group.
 
 Now that you have some Events placed into Groups, you can make a Tile Block use that Group to randomly place Tokens representing those Events on its tiles. Use the dropdown menu to select which Group the Companion App will use. **Only Groups whose Events are ALL marked as Token Interactions will appear in the dropdown.** The Editor will tell you how many Events it found in that Group. It will also tell you how many fixed Tokens you've already placed on the Block's tiles. You can only use as many fixed/random Tokens as there are spaces available on the Block's tiles.
 

@@ -7,7 +7,7 @@ The Enemy Pool System is an automatic yet flexible and customizable system that 
 
 In a nutshell, you give the system points (the **Base Pool Points**) which the Companion App "spends" on **generating enemies** and **adding elite modifiers** to them. Each enemy type and modifier has a different cost. A Hill Troll "costs" more than a Ruffian, for example. The points are automatically scaled based on Hero count and game difficulty. It's that easy!
 
-The **Base Pool Points** value is a **baseline** for determining the difficulty of the enemies generated for the Event. It defaults to 10, representing **1 Hero at Normal Difficulty**. This value is automatically scaled in the Companion App by a harder or easier difficulty (Easy/Hard) and any additional Heroes.
+The **Base Pool Points** value is a **baseline** for determining the difficulty of the enemies generated for the Event. It defaults to 10, representing **1 Hero at Normal Difficulty**. Use smaller numbers to give the system less points to work with (easier encounters). Use a larger value to create a more difficult Event. The Base Points are automatically scaled in the Companion App by a harder or easier difficulty (Easy/Hard) and any additional Heroes.
 
 **Difficulty Bias** changes how the Companion App scales the Base Pool Points based on Hero counts above 1.
 

@@ -15,7 +15,7 @@ The last option lets you choose which enemy types **can possibly be included** i
 
 To get an idea of how your enemies will appear in the Companion App, use the **Simulator** to see a visual representation of a possible encounter using the values you provided. The Simulator uses the same algorithm as the Companion App. In the Simulator, each time you **Re-Roll This Encounter**, a new encounter is generated to show you all the enemy groups created. For each generated group, the data show the enemy type, how many enemies are in the group, the cost to generate the group, and any elite modifiers that were added.
 
-**To disable the Pool System for the Event** and only use Scripted Enemies you create, set the **Base Pool Points** to 0.
+**To disable the Pool System for the Event** and only use Scripted Enemies you manually create, set the **Base Pool Points** to 0.
 
 ### Scripted Enemy Groups
 Scripted Enemy Groups provide a means to manually create groups of enemies with specific, non-random properties. Scripted Enemies allow you to use your own values for damage, health and elite modifiers, and is where you would create special enemies with unique names and non-standard attributes. Scripted Enemies are guaranteed to spawn with the Event exactly as you created them. 

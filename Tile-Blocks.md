@@ -27,6 +27,7 @@ Example: Using Tiles 201 and 202, we have 4 spaces available, and we're not usin
 1) Because Events are randomly chosen out of Groups, keep in mind not to place Events that are detrimental to Scenario completion into Groups since no Event is guaranteed to be used (UNLESS, of course, you are using ALL Events in the Group).
 2) If you place an Event into a Token Interaction Group, you typically don't want to use it elsewhere, whether that be in another Group or assigned to a fixed Token in the Token Editor. This isn't for a technical reason - it could be confusing to players to see the same Token/Event appear in many places. You could, of course, design an Event where this would be normal.
 3) Only Events marked as **Token Interactions** can be placed into a Group.
+4) If you add or remove Events from the Group assigned to this Block, you may need to revisit these settings to adjust the number of Events to use from the Group.
 
 **Flavor Text** is optional story text that is shown to the players when the Block is **first activated**. It is only shown once.
 

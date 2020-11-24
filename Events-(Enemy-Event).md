@@ -13,7 +13,7 @@ The **Base Pool Points** value is a **baseline** for determining the difficulty 
 
 The last option lets you choose which enemy types **can possibly be included** in the randomly generated pool of enemies. The point cost of each enemy type is also given. **Note: This is the cost of the FIRST enemy added to the group. Additional enemies added to a group use .6 of the cost.**
 
-To get an idea of how your enemies will appear in the Companion App, use the **Simulator** to see a visual representation of a possible encounter using the values you provided. The Simulator uses the same algorithm as the Companion App. In the Simulator, each time you **Re-Roll This Encounter**, a new encounter is generated to show you all the groups created. For each generated group, the data show the enemy type, how many enemies are in the group, the cost to generate the group, and any elite modifiers that were added.
+To get an idea of how your enemies will appear in the Companion App, use the **Simulator** to see a visual representation of a possible encounter using the values you provided. The Simulator uses the same algorithm as the Companion App. In the Simulator, each time you **Re-Roll This Encounter**, a new encounter is generated to show you all the enemy groups created. For each generated group, the data show the enemy type, how many enemies are in the group, the cost to generate the group, and any elite modifiers that were added.
 
 **To disable the Pool System for the Event** and only use Scripted Enemies you create, set the **Base Pool Points** to 0.
 

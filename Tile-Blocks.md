@@ -13,7 +13,9 @@ Now that you have some Events placed into Groups, you can make a Tile Block use 
 
 The Editor tells you how many total spaces are available to place Tokens in the Block. It will also tell you the maximum number of Events that can be used out of the Group you've selected above. Enter a number up to the maximum. By using **less** Events than you have in the Group, each playthrough of your Scenario will be different, since Events are randomly chosen out of Groups. 
 
-Because Events are randomly used out of Groups, keep in mind not to place Events that are detrimental to Scenario completion into Groups (UNLESS, of course, you are using ALL Events in the Group). In the Companion App, Events are randomly chosen out of the Group and randomly placed on the tiles in the Tile Block.
+#### Things To Keep In Mind
+1) Because Events are randomly chosen out of Groups, keep in mind not to place Events that are detrimental to Scenario completion into Groups since no Event is guaranteed to be used (UNLESS, of course, you are using ALL Events in the Group).
+2) If you place an Event into a Token Interaction Group, you typically don't want to use it elsewhere, whether that be in another Group or assigned to a Fixed Token in the Token Editor. This isn't for a technical reason - it could be confusing to players to see the same Token/Event appear in many places. You could, of course, design an Event where this would be normal.
 
 **Flavor Text** is optional story text that is shown to the players when the Block is **first activated**. It is only shown once.
 

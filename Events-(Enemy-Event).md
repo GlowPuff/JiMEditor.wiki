@@ -1,4 +1,4 @@
-When an **Enemy Event** is activated, one or more enemy figures will be spawned on the board. Enemy Events have 2 different systems for creating enemy encounters - the **Enemy Pool System** and **Scripted Enemy Groups**.
+When an **Enemy Event** is activated, one or more enemy figures will be spawned on the board. Enemy Events use 2 different systems for creating enemy encounters - the **Enemy Pool System** and **Scripted Enemy Groups**.
 
 Scripted Enemies and the Pool System are mutually exclusive and do not depend on each other. You can create an Enemy Event that only uses the Pool System, or uses both the Pool and Scripted Enemies, or just Scripted Enemies. Whereas ALL Scripted Enemies will spawn with the Event, enemies generated from the Pool System are completely random every time. 
 

@@ -34,3 +34,12 @@ To play a Campaign Package, place the ZIP in your "Documents/Your Journey" folde
 
 ### Deleting A Campaign
 To permanently delete a Campaign, click the **Delete Campaign** button. You will be asked to confirm your decision. **Deleting a Campaign will not delete the Scenarios included in it**. Any Scenarios included in the Campaign will instead be moved one directory up to the "Documents/Your Journey" folder, essentially turning them into Standalone Scenarios.
+
+The **Settings Tab** is where you can edit various Campaign features.
+
+### Campaign Triggers
+A Campaign Trigger is a special Trigger that is only useable from within Scenarios that are part of a Campaign. After it's created in the Campaign Manager, it becomes available to every Scenario in the Campaign.
+
+A Campaign Trigger fires like normal, except its value also carries over into future Scenarios in the Campaign. Another Scenario can read the result (True/False) of a **previously fired** (or un-fired) Campaign Trigger. In this way, **a Scenario can react** to players' actions from a previous Scenario.
+
+See [Campaign Triggers](https://github.com/GlowPuff/JiMEditor/wiki/Triggers-(Campaign-Trigger)) for details.

@@ -1,5 +1,7 @@
 # Getting Started
-Start the app and select "New Standalone Scenario" under the New Project section on the right. Information about Campaigns is in its own help section in the sidebar.
+Start the app and select "New Standalone Scenario" under the New Project section on the right of the app window. 
+
+See the [Campaign Manager](https://github.com/GlowPuff/JiMEditor/wiki/Campaign-Manager) section for information about Campaigns.
 
 A Scenario is made up of a few core components - Tile Blocks, Objectives, Events and Triggers. Each component has its own Wiki page with detailed information (see the sidebar on the right). For now, start with **Editor Basics** below for an overview of what makes up a Scenario and learn about the app's editing features.
 

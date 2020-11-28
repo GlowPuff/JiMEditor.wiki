@@ -43,3 +43,9 @@ A Campaign Trigger is a special Trigger that is only useable from within Scenari
 A Campaign Trigger fires like normal, except its value also carries over into future Scenarios in the Campaign. Another Scenario can read the result (True/False) of a **previously fired** (or un-fired) Campaign Trigger. In this way, **a Scenario can react** to players' actions from a previous Scenario.
 
 See [Campaign Triggers](https://github.com/GlowPuff/JiMEditor/wiki/Triggers-(Campaign-Trigger)) for details.
+
+### Campaign Description
+Give a short description to your Campaign here. This description appears in the Companion App when players are choosing which Journey to play.
+
+### Campaign Story
+Use the Campaign Story to tell your story to the players. It can be any length. Players can read the story any time they want from the Campaign Status screen in the Companion App.

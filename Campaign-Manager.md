@@ -26,7 +26,7 @@ To remove a Scenario from the Campaign, click the red X button for the Scenario 
 **If you DO wish to remove and permanently delete a Scenario**, hold down the **control key** when clicking the X button. You will be asked to confirm your decision.
 
 ### Campaign Packages
-Use the **Create Package** button to zip up your Campaign so you can share it with others to play. The ZIP archive will be located in the Campaign project folder. Click the **Open Project Folder** button to open an Explorer (Windows OS) window at your Campaign's folder location.
+Use the **Create Package** button to zip up your Campaign so you can share it with others to play. The ZIP archive will be located in the Campaign project folder. Click the **Open Project Folder** button to open an Explorer window (Windows OS) at your Campaign's folder location.
 
 To play a Campaign Package, place the ZIP in your "Documents/Your Journey" folder. The Companion App will read the ZIP and unpack it into a subfolder using the Campaign ID as the folder name.
 
